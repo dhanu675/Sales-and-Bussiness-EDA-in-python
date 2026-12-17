@@ -31,11 +31,11 @@ This project focuses on analyzing 12 months of sales transaction data using Pyth
 - Visualized monthly revenue trends.
 
 ## Project Files
-- `Trainlyze_Sales_Business_EDA.ipynb` – Python analysis notebook.
+- `Sales_Business_EDA.ipynb` – Python analysis notebook.
 - `README.md` – Project documentation.
 - Dataset CSV files – Monthly sales records.
 
 ## Conclusion
 This project helped me improve my Python, Pandas, data cleaning, exploratory data analysis, and data visualization skills. The analysis provides useful business insights to support sales and marketing decisions.
 
-**Train. Track. Transform.**
+
